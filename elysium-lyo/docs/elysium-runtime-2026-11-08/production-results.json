@@ -1,0 +1,51 @@
+[
+  {
+    "test": "production-boot",
+    "pass": true
+  },
+  {
+    "test": "nature-keyboard-close-water-slider",
+    "pass": true
+  },
+  {
+    "test": "first-third-person-and-control-modes",
+    "pass": true
+  },
+  {
+    "test": "sky-time-advances",
+    "pass": true,
+    "delta": 0.999399999976168
+  },
+  {
+    "test": "sun-direction-changes-with-time",
+    "pass": true,
+    "noon": [
+      -500.7531269588894,
+      515.01350399381,
+      158.8385116412226
+    ],
+    "dusk": [
+      -137.56992297372773,
+      189.93987020382855,
+      8.423240540195991
+    ]
+  },
+  {
+    "test": "logo-season-toggle-and-recovered-model",
+    "pass": true
+  },
+  {
+    "test": "desktop-console-network",
+    "pass": true,
+    "errors": [],
+    "failed": []
+  },
+  {
+    "test": "mobile390-production-boot",
+    "pass": true,
+    "controls": 1,
+    "fov": 85,
+    "joystick": true,
+    "errors": []
+  }
+]

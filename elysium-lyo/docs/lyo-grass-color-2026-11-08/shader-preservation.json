@@ -1,0 +1,7 @@
+{
+  "shadowLightingFogIdentical": true,
+  "playerDisplacementIdentical": true,
+  "nativeUniformsPreserved": true,
+  "alphaMaskRemoved": true,
+  "opaqueGrass": true
+}

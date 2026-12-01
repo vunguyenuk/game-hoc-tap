@@ -1,0 +1,16 @@
+{
+  "nodeTests": {
+    "pass": 13,
+    "fail": 0,
+    "active": 10,
+    "archive": 3
+  },
+  "productionBrowserChecks": {
+    "pass": 16,
+    "fail": 0
+  },
+  "distOriginalAssetsVerified": 58,
+  "distRecoveredAssetsVerified": 10,
+  "distBridgeHashVerified": true,
+  "build": "passed"
+}

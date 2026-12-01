@@ -1,0 +1,788 @@
+{
+  "date": "2026-11-08",
+  "environment": "Chrome headless macOS, localhost; mobile emulation, not physical devices",
+  "results": [
+    {
+      "phase": "boot",
+      "errors": [],
+      "state": {
+        "pos": [
+          34,
+          13.087807655334476,
+          26
+        ],
+        "muted": true,
+        "quality": 1,
+        "calls": 1,
+        "triangles": 2
+      },
+      "note": "renderer.info here counts only final fullscreen postprocess; see renderer phase for scene statistics."
+    },
+    {
+      "phase": "nature",
+      "save": {
+        "before": {
+          "timeOfDay": 0.4,
+          "daySpeed": 300,
+          "dynamicDay": false,
+          "fogHeight": 0.15
+        },
+        "serialized": {
+          "skyColors": {
+            "dawn": {
+              "up": "a9c2ee",
+              "mid": "f6c9d9",
+              "down": "ffd9b8"
+            },
+            "noon": {
+              "up": "6fbff0",
+              "mid": "b9e2f2",
+              "down": "f3eee4"
+            },
+            "dusk": {
+              "up": "5a5f9e",
+              "mid": "e58fb3",
+              "down": "ffb37a"
+            },
+            "night": {
+              "up": "11121a",
+              "mid": "1b1d33",
+              "down": "2a2d4a"
+            }
+          },
+          "fogColors": {
+            "dawn": {
+              "near": "f6d6c0",
+              "mid": "f8dccb",
+              "far": "ffd9b8"
+            },
+            "noon": {
+              "near": "e9e4da",
+              "mid": "e3edf0",
+              "far": "f3eee4"
+            },
+            "dusk": {
+              "near": "f2a77a",
+              "mid": "f0b49a",
+              "far": "ffb37a"
+            },
+            "night": {
+              "near": "1b1d33",
+              "mid": "20233d",
+              "far": "2a2d4a"
+            }
+          },
+          "density": {
+            "dawn": 0.0075,
+            "noon": 0.0045,
+            "dusk": 0.0075,
+            "night": 0.0095
+          },
+          "lightIntensity": {
+            "dawn": 2.2,
+            "noon": 2.8,
+            "dusk": 2.1,
+            "night": 0.9
+          },
+          "skyProps": {
+            "step1": 0.12,
+            "step2": 0.45,
+            "sharpness1": 0.3,
+            "sharpness2": 0.5
+          },
+          "terrainProps": {
+            "grass": {
+              "base": "86a648",
+              "tip1": "a8d15a",
+              "tip2": "c7ff72",
+              "noiseScale": 2
+            },
+            "terrain": {
+              "grass": "8fae4f",
+              "beach": "e6c98a",
+              "rock": "a9a7b8"
+            }
+          },
+          "waterProps": {
+            "colors": {
+              "foam": "ffffff",
+              "shallow": "9be7d8",
+              "deep": "2f8fb3"
+            },
+            "depthSoftness": 4,
+            "foamWidth": 0.8,
+            "foamScale": 4,
+            "foamSpeed": 0.5,
+            "waveFreq": 0.6,
+            "waveAmp": 0.25,
+            "waveSpeed": 1.2
+          }
+        },
+        "after": {
+          "timeOfDay": 0.4,
+          "daySpeed": 300,
+          "dynamicDay": false,
+          "fogHeight": 0.15
+        }
+      },
+      "periods": [
+        {
+          "t": 0.1,
+          "editing": "dawn",
+          "rendering": [
+            "noon",
+            "noon",
+            0.04296875
+          ]
+        },
+        {
+          "t": 0.3,
+          "editing": "noon",
+          "rendering": [
+            "noon",
+            "noon",
+            0.68359375
+          ]
+        },
+        {
+          "t": 0.6,
+          "editing": "dusk",
+          "rendering": [
+            "night",
+            "night",
+            0.04296874999999991
+          ]
+        },
+        {
+          "t": 0.8,
+          "editing": "night",
+          "rendering": [
+            "night",
+            "night",
+            0.6835937500000002
+          ]
+        }
+      ]
+    },
+    {
+      "phase": "walk",
+      "pos": [
+        32.41699754768574,
+        13.55353525430703,
+        22.89318275684763
+      ]
+    },
+    {
+      "phase": "sprint",
+      "pos": [
+        29.111951918523665,
+        14.451955145699722,
+        16.406665483880317
+      ]
+    },
+    {
+      "phase": "jump",
+      "state": {
+        "y": 14.590930186896175,
+        "vy": 0,
+        "ground": true
+      },
+      "note": "Key press released before a rendered frame; superseded by jump-held test."
+    },
+    {
+      "phase": "collect",
+      "key": "timer",
+      "state": {
+        "powers": {
+          "timer": true,
+          "water": false,
+          "terrain": false,
+          "fog": false,
+          "sky": false
+        },
+        "count": "1/5"
+      }
+    },
+    {
+      "phase": "collect",
+      "key": "water",
+      "state": {
+        "powers": {
+          "timer": true,
+          "water": true,
+          "terrain": false,
+          "fog": false,
+          "sky": false
+        },
+        "count": "2/5"
+      }
+    },
+    {
+      "phase": "collect",
+      "key": "terrain",
+      "state": {
+        "powers": {
+          "timer": true,
+          "water": true,
+          "terrain": true,
+          "fog": false,
+          "sky": false
+        },
+        "count": "3/5"
+      }
+    },
+    {
+      "phase": "collect",
+      "key": "fog",
+      "state": {
+        "powers": {
+          "timer": true,
+          "water": true,
+          "terrain": true,
+          "fog": true,
+          "sky": false
+        },
+        "count": "4/5"
+      }
+    },
+    {
+      "phase": "collect",
+      "key": "sky",
+      "state": {
+        "powers": {
+          "timer": true,
+          "water": true,
+          "terrain": true,
+          "fog": true,
+          "sky": true
+        },
+        "count": "5/5"
+      }
+    },
+    {
+      "phase": "natureUI",
+      "open": "panel nature open"
+    },
+    {
+      "phase": "persistence",
+      "state": {
+        "powers": {
+          "timer": true,
+          "water": true,
+          "terrain": true,
+          "fog": true,
+          "sky": true
+        },
+        "count": "5/5",
+        "orbs": 0
+      }
+    },
+    {
+      "phase": "firstPerson",
+      "state": {
+        "mode": 2,
+        "visible": false
+      }
+    },
+    {
+      "phase": "halloween",
+      "state": {
+        "on": true,
+        "blend": 0.9802297522583028
+      }
+    },
+    {
+      "phase": "jump-held",
+      "state": {
+        "y": 14.358605948516985,
+        "vy": 6.456800000667575,
+        "ground": false
+      }
+    },
+    {
+      "phase": "axe",
+      "violations": [
+        {
+          "id": "label-content-name-mismatch",
+          "impact": "serious",
+          "count": 1,
+          "examples": [
+            {
+              "target": [
+                "#btn-powers"
+              ],
+              "summary": "Fix any of the following:\n  Text inside the element is not included in the accessible name"
+            }
+          ]
+        },
+        {
+          "id": "label",
+          "impact": "critical",
+          "count": 3,
+          "examples": [
+            {
+              "target": [
+                "#camera-drag"
+              ],
+              "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element has no placeholder attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            },
+            {
+              "target": [
+                ".ctl:nth-child(1) > input[step=\"0.001\"][max=\"1\"][min=\"0\"]"
+              ],
+              "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element has no placeholder attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            },
+            {
+              "target": [
+                "input[min=\"30\"]"
+              ],
+              "summary": "Fix any of the following:\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element has no placeholder attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            }
+          ]
+        },
+        {
+          "id": "meta-viewport",
+          "impact": "moderate",
+          "count": 1,
+          "examples": [
+            {
+              "target": [
+                "meta[name=\"viewport\"]"
+              ],
+              "summary": "Fix any of the following:\n  user-scalable=no on <meta> tag disables zooming on mobile devices"
+            }
+          ]
+        },
+        {
+          "id": "region",
+          "impact": "moderate",
+          "count": 23,
+          "examples": [
+            {
+              "target": [
+                "#scene"
+              ],
+              "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+            },
+            {
+              "target": [
+                ".power.unlocked:nth-child(1) > .tip > h6"
+              ],
+              "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+            },
+            {
+              "target": [
+                ".power.unlocked:nth-child(1) > .tip > .tip__text"
+              ],
+              "summary": "Fix any of the following:\n  Some page content is not contained by landmarks"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "phase": "qualityExtreme",
+      "state": {
+        "quality": 0,
+        "dpr": 1,
+        "grass": [
+          125,
+          125,
+          120,
+          120,
+          71,
+          160,
+          70000,
+          70,
+          110
+        ]
+      }
+    },
+    {
+      "phase": "pointer-before-blur",
+      "state": {
+        "pad": {
+          "x": 1,
+          "y": 0.6303030303030305
+        },
+        "pointer": true
+      }
+    },
+    {
+      "phase": "pointer-after-blur",
+      "state": {
+        "pad": {
+          "x": 1,
+          "y": 0.6303030303030305
+        },
+        "pointer": true,
+        "move": {
+          "x": 0.8459758817811537,
+          "y": 0.5332211618499395
+        }
+      }
+    },
+    {
+      "phase": "reset",
+      "properties": {
+        "timeOfDay": 0.75,
+        "daySpeed": 600,
+        "dynamicDay": false,
+        "fogHeight": 0.15
+      }
+    },
+    {
+      "phase": "tabs",
+      "tabs": [
+        {
+          "id": "",
+          "text": "THỜI GIAN",
+          "panel": "panel nature",
+          "loader": false
+        },
+        {
+          "id": "",
+          "text": "",
+          "panel": "panel nature",
+          "loader": false
+        },
+        {
+          "id": "",
+          "text": "",
+          "panel": "panel nature",
+          "loader": false
+        },
+        {
+          "id": "",
+          "text": "",
+          "panel": "panel nature",
+          "loader": false
+        },
+        {
+          "id": "",
+          "text": "SƯƠNG MÙ",
+          "panel": "panel nature",
+          "loader": false
+        },
+        {
+          "id": "",
+          "text": "BẦU TRỜI",
+          "panel": "panel nature",
+          "loader": false
+        },
+        {
+          "id": "",
+          "text": "ĐẤT ĐAI",
+          "panel": "panel nature",
+          "loader": false
+        },
+        {
+          "id": "",
+          "text": "MẶT NƯỚC",
+          "panel": "panel nature",
+          "loader": false
+        },
+        {
+          "id": "nature-save",
+          "text": "LƯU",
+          "panel": "panel nature",
+          "loader": false
+        },
+        {
+          "id": "nature-reset",
+          "text": "XONG!",
+          "panel": "panel nature",
+          "loader": false
+        },
+        {
+          "id": "",
+          "text": "ELYSIUM\n      MÙA XUÂN\n    \n\n    \n ",
+          "loader": false
+        },
+        {
+          "id": "logo",
+          "text": "ELYSIUM\n      MÙA XUÂN",
+          "loader": false
+        },
+        {
+          "id": "btn-sound",
+          "text": "",
+          "loader": false
+        },
+        {
+          "id": "btn-settings",
+          "text": "",
+          "loader": false
+        },
+        {
+          "id": "btn-powers",
+          "text": "5/5",
+          "loader": false
+        }
+      ]
+    },
+    {
+      "phase": "raf",
+      "perf": {
+        "median": 16.69999999999891,
+        "max": 16.799999999999272,
+        "mode": 2
+      }
+    },
+    {
+      "phase": "mobileLayout",
+      "viewport": [
+        390,
+        844
+      ],
+      "state": {
+        "width": 390,
+        "powers": {
+          "x": 14,
+          "y": 600,
+          "width": 324,
+          "height": 68,
+          "top": 600,
+          "right": 338,
+          "bottom": 668,
+          "left": 14
+        },
+        "last": {
+          "x": 284.00634765625,
+          "y": 611.00634765625,
+          "width": 41.9873046875,
+          "height": 41.9873046875,
+          "top": 611.00634765625,
+          "right": 325.99365234375,
+          "bottom": 652.99365234375,
+          "left": 284.00634765625
+        }
+      }
+    },
+    {
+      "phase": "mobileLayout",
+      "viewport": [
+        320,
+        568
+      ],
+      "state": {
+        "width": 320,
+        "powers": {
+          "x": 14,
+          "y": 324,
+          "width": 324,
+          "height": 68,
+          "top": 324,
+          "right": 338,
+          "bottom": 392,
+          "left": 14
+        },
+        "last": {
+          "x": 284,
+          "y": 335,
+          "width": 42,
+          "height": 42,
+          "top": 335,
+          "right": 326,
+          "bottom": 377,
+          "left": 284
+        }
+      }
+    },
+    {
+      "phase": "mobileLayout",
+      "viewport": [
+        844,
+        390
+      ],
+      "state": {
+        "width": 844,
+        "powers": {
+          "x": 22,
+          "y": 136,
+          "width": 410,
+          "height": 78,
+          "top": 136,
+          "right": 432,
+          "bottom": 214,
+          "left": 22
+        },
+        "last": {
+          "x": 360,
+          "y": 146,
+          "width": 54,
+          "height": 54,
+          "top": 146,
+          "right": 414,
+          "bottom": 200,
+          "left": 360
+        }
+      }
+    },
+    {
+      "phase": "touchcancel",
+      "state": {
+        "before": {
+          "x": 0.7071067811865476,
+          "y": 0.7071067811865476
+        },
+        "after": {
+          "x": 0.7071067811865476,
+          "y": 0.7071067811865476
+        }
+      }
+    },
+    {
+      "phase": "color",
+      "key": "fog",
+      "state": "123456"
+    },
+    {
+      "phase": "color",
+      "key": "sky",
+      "state": "123456"
+    },
+    {
+      "phase": "color",
+      "key": "terrain",
+      "state": "123456"
+    },
+    {
+      "phase": "color",
+      "key": "water",
+      "state": "123456"
+    },
+    {
+      "phase": "waterUniform",
+      "value": 7
+    },
+    {
+      "phase": "saved-colors",
+      "state": {
+        "fog": "123456",
+        "sky": "123456",
+        "grass": "123456",
+        "water": "123456",
+        "depth": 7
+      }
+    },
+    {
+      "phase": "invalid-settings",
+      "errors": [
+        "Cannot set properties of undefined (setting 'mode')"
+      ],
+      "loader": "ĐANG CHUẨN BỊ...",
+      "debug": false
+    },
+    {
+      "phase": "reset-fall",
+      "state": [
+        34,
+        13.087807655334476,
+        26
+      ]
+    },
+    {
+      "phase": "density-feedback",
+      "state": {
+        "day": {
+          "editing": "dawn",
+          "rendered": 0.0045
+        },
+        "night": {
+          "editing": "dusk",
+          "rendered": 0.0095
+        }
+      }
+    },
+    {
+      "phase": "renderer",
+      "state": {
+        "frame": 1157,
+        "calls": 55,
+        "triangles": 344956,
+        "points": 700,
+        "lines": 0,
+        "geometries": 90,
+        "textures": 10
+      }
+    },
+    {
+      "phase": "panel-drag",
+      "bounds": {
+        "x": 1360,
+        "y": 840,
+        "width": 380,
+        "height": 502,
+        "top": 840,
+        "right": 1740,
+        "bottom": 1342,
+        "left": 1360
+      }
+    },
+    {
+      "phase": "loader320-hit",
+      "state": {
+        "button": {
+          "x": 59.859375,
+          "y": 441.765625,
+          "width": 200.28125,
+          "height": 22,
+          "top": 441.765625,
+          "right": 260.140625,
+          "bottom": 463.765625,
+          "left": 59.859375
+        },
+        "riddle": {
+          "x": 16,
+          "y": 397.296875,
+          "width": 288,
+          "height": 130.953125,
+          "top": 397.296875,
+          "right": 304,
+          "bottom": 528.25,
+          "left": 16
+        },
+        "hit": "riddle"
+      }
+    },
+    {
+      "phase": "fresh-mobile320",
+      "last": {
+        "x": 284,
+        "y": 335,
+        "width": 42,
+        "height": 42,
+        "top": 335,
+        "right": 326,
+        "bottom": 377,
+        "left": 284
+      }
+    },
+    {
+      "phase": "elysium-reference-entry",
+      "errors": [],
+      "pop": {
+        "style": null,
+        "display": "flex",
+        "opacity": "0"
+      },
+      "note": "Sample taken before season popup fully animated; see reference-elysium-game.png. Gameplay parity was not fully tested."
+    },
+    {
+      "phase": "local-server-malformed-url",
+      "path": "/%ZZ",
+      "port": 8891,
+      "exitCode": 1,
+      "error": "URIError: URI malformed at serve.mjs:19"
+    },
+    {
+      "phase": "build",
+      "status": "pass",
+      "jsBytes": 641799,
+      "sha256": "94840a80320a57f2d670aed6fae85d1c134f58e04e00f99fcf3fa7bbc796843b",
+      "existingDistMatches": true,
+      "gzipBytes": 179919
+    }
+  ]
+}

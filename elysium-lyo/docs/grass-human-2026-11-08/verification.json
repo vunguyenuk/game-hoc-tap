@@ -1,0 +1,103 @@
+{
+  "date": "2026-11-08",
+  "environment": "Chrome headless macOS; mobile emulation",
+  "results": [
+    {
+      "test": "walk",
+      "pass": true,
+      "start": [
+        34,
+        13.087807655334476,
+        26
+      ],
+      "end": [
+        31.91444877848151,
+        13.664379976373695,
+        21.90687526287874
+      ]
+    },
+    {
+      "test": "sprint",
+      "pass": true,
+      "end": [
+        27.611609164801482,
+        15.145254922451143,
+        13.462077033566569
+      ]
+    },
+    {
+      "test": "jump",
+      "pass": true,
+      "grounded": false,
+      "vy": 7.3910666653315165
+    },
+    {
+      "test": "quality",
+      "pass": true,
+      "quality": 0,
+      "blades": 64784,
+      "depth": true
+    },
+    {
+      "test": "quality",
+      "pass": true,
+      "quality": 1,
+      "blades": 51819,
+      "depth": true
+    },
+    {
+      "test": "quality",
+      "pass": true,
+      "quality": 2,
+      "blades": 25906,
+      "depth": true
+    },
+    {
+      "test": "first-third-person",
+      "pass": true
+    },
+    {
+      "test": "swim",
+      "pass": true,
+      "swimming": true,
+      "y": -0.8629062857273659
+    },
+    {
+      "test": "five-powers",
+      "pass": true
+    },
+    {
+      "test": "powers-reload",
+      "pass": true
+    },
+    {
+      "test": "frame-sample",
+      "medianMs": 16.69999999999891,
+      "p95Ms": 16.700000000000728,
+      "maxMs": 16.799999999999272
+    },
+    {
+      "test": "halloween",
+      "pass": true
+    },
+    {
+      "test": "console-errors",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "test": "mobile390-boot",
+      "pass": true,
+      "errors": []
+    },
+    {
+      "test": "production-launcher-server",
+      "pass": true,
+      "human": true,
+      "grass": 49,
+      "pitch": 0.600634765625,
+      "distance": 11.5,
+      "errors": []
+    }
+  ]
+}

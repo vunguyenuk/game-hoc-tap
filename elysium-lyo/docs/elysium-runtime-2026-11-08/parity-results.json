@@ -1,0 +1,194 @@
+{
+  "original": {
+    "signature": {
+      "physics": {
+        "gravity": -400,
+        "walk": 30,
+        "run": 90,
+        "jump": 150,
+        "steps": 5
+      },
+      "camera": {
+        "damping": 0.02,
+        "rotateSpeed": 1,
+        "zoomSpeed": 0.05,
+        "minPolar": 0.3490658503988659,
+        "maxPolar": 2.9670597283903604
+      },
+      "water": {
+        "depthSoftness": 70,
+        "foamSpeed": 0.005,
+        "foamScale": 5,
+        "waveFreq": 30,
+        "waveAmp": 2.5,
+        "waveSpeed": 0.9
+      },
+      "waterVertex": "09aec3214139e3b70759ce280c6ffe693af715aa57936f8025d0af9a3fbf7746",
+      "waterFragment": "e20e19aae980d04bd472280672c9087c09b0c5aebdc90c62f7a3205f7f768ee9",
+      "grassVertex": "35d8186aa89a87ce3d4a717cbac87c7e28d75dd37f94da4bd5f1715765d08978",
+      "skyFragment": "85dfe6030984aec9ea8124c3b0ee666b348699029865c81a2957935fa6e43fea",
+      "animationDurations": {
+        "run": 0.6333333253860474,
+        "walk": 1.0333333015441895,
+        "idle": 9.933333396911621,
+        "jump": 0.36666667461395264,
+        "fall": 0.699999988079071,
+        "swim": 4.5333333015441895
+      },
+      "shadows": {
+        "enabled": true,
+        "sun": true,
+        "casts": 1,
+        "receives": 1
+      }
+    },
+    "orbitDelta": -0.8377578409349635,
+    "zoom": {
+      "before": 150,
+      "after": 95
+    },
+    "start": [
+      -500.76058340031324,
+      115.01460495989089,
+      158.84075267934793
+    ],
+    "walk": {
+      "position": [
+        -493.0760043846891,
+        114.89507540144552,
+        181.73463198167147
+      ],
+      "action": 1,
+      "animation": "walk"
+    },
+    "run": {
+      "position": [
+        -467.8344190558155,
+        115.25387331146896,
+        257.32554841654064
+      ],
+      "animation": "idle"
+    },
+    "jump": {
+      "action": 0,
+      "vy": 96.64000000953664,
+      "animation": "jump"
+    },
+    "swim": {
+      "action": 5,
+      "animation": "swim",
+      "position": [
+        1800,
+        71.99999,
+        1800
+      ]
+    },
+    "waterChanged": {
+      "property": 3.3,
+      "uniform": 3.3
+    },
+    "natureSave": {
+      "elysiumSavedConfigs": "{\"skyColorSettings\":{\"dawn\":{\"up\":\"f2f2f2\",\"mid\":\"d1e8e2\",\"down\":\"efd2c2\"},\"noon\":{\"up\":\"80caff\",\"mid\":\"8ae8ff\",\"down\":\"f2f2f2\"},\"dusk\":{\"up\":\"5f6fa2\",\"mid\":\"e09fd5\",\"down\":\"ffdac1\"},\"night\":{\"up\":\"1b1b41\",\"mid\":\"1c1e3f\",\"down\":\"0b0e2f\"}},\"fogColorSettings\":{\"dawn\":{\"near\":\"1be5dd\",\"mid\":\"f9df9a\",\"far\":\"f9d8a7\"},\"noon\":{\"near\":\"ddd632\",\"mid\":\"ffffff\",\"far\":\"ffffff\"},\"dusk\":{\"near\":\"d98c32\",\"mid\":\"f9d8a7\",\"far\":\"f9d8a7\"},\"night\":{\"near\":\"0f8aff\",\"mid\":\"0a0c4f\",\"far\":\"000033\"}},\"miscProps\":{\"density\":{\"dawn\":{\"value\":0.0008},\"noon\":{\"value\":0.00044},\"dusk\":{\"value\":0.0009},\"night\":{\"value\":0.002}},\"lightIntensity\":{\"dawn\":{\"value\":0.9},\"noon\":{\"value\":1},\"dusk\":{\"value\":0.9},\"night\":{\"value\":0.6}}},\"skyProps\":{\"step1\":{\"value\":0.25},\"step2\":{\"value\":0.7},\"sharpness1\":{\"value\":0.4},\"sharpness2\":{\"value\":0.4}},\"terrainProps\":{\"grass\":{\"tip1\":\"52a752\",\"tip2\":\"285328\",\"base\":\"1b3f1b\",\"noiseScale\":2},\"terrain\":{\"grass\":\"1b3f1b\",\"beach\":\"d6a13c\",\"rock\":\"dddddd\"}},\"waterProps\":{\"colors\":{\"foam\":\"ffffff\",\"shallow\":\"71d1bf\",\"deep\":\"1cafc9\"},\"depthSoftness\":70,\"foamSpeed\":0.005,\"foamScale\":5,\"foamSoftness\":10,\"waveFreq\":30,\"waveAmp\":3.3,\"waveSpeed\":0.9}}"
+    },
+    "errors": []
+  },
+  "styled": {
+    "signature": {
+      "physics": {
+        "gravity": -400,
+        "walk": 30,
+        "run": 90,
+        "jump": 150,
+        "steps": 5
+      },
+      "camera": {
+        "damping": 0.02,
+        "rotateSpeed": 1,
+        "zoomSpeed": 0.05,
+        "minPolar": 0.3490658503988659,
+        "maxPolar": 2.9670597283903604
+      },
+      "water": {
+        "depthSoftness": 70,
+        "foamSpeed": 0.005,
+        "foamScale": 5,
+        "waveFreq": 30,
+        "waveAmp": 2.5,
+        "waveSpeed": 0.9
+      },
+      "waterVertex": "09aec3214139e3b70759ce280c6ffe693af715aa57936f8025d0af9a3fbf7746",
+      "waterFragment": "e20e19aae980d04bd472280672c9087c09b0c5aebdc90c62f7a3205f7f768ee9",
+      "grassVertex": "35d8186aa89a87ce3d4a717cbac87c7e28d75dd37f94da4bd5f1715765d08978",
+      "skyFragment": "85dfe6030984aec9ea8124c3b0ee666b348699029865c81a2957935fa6e43fea",
+      "animationDurations": {
+        "run": 0.6333333253860474,
+        "walk": 1.0333333015441895,
+        "idle": 9.933333396911621,
+        "jump": 0.36666667461395264,
+        "fall": 0.699999988079071,
+        "swim": 4.5333333015441895
+      },
+      "shadows": {
+        "enabled": true,
+        "sun": true,
+        "casts": 1,
+        "receives": 1
+      }
+    },
+    "orbitDelta": -0.8377578409349735,
+    "zoom": {
+      "before": 150,
+      "after": 95
+    },
+    "start": [
+      -500.7594657253853,
+      115.01443993181495,
+      158.84041676146228
+    ],
+    "walk": {
+      "position": [
+        -493.03619981111717,
+        114.89491230185055,
+        181.84830907122065
+      ],
+      "action": 1,
+      "animation": "walk"
+    },
+    "run": {
+      "position": [
+        -468.1137728990176,
+        115.2375960359538,
+        256.47681820337175
+      ],
+      "animation": "run"
+    },
+    "jump": {
+      "action": 0,
+      "vy": 90,
+      "animation": "jump"
+    },
+    "swim": {
+      "action": 5,
+      "animation": "swim",
+      "position": [
+        1800,
+        71.99999,
+        1800
+      ]
+    },
+    "waterChanged": {
+      "property": 3.3,
+      "uniform": 3.3
+    },
+    "natureSave": {
+      "elysiumSavedConfigs": "{\"skyColorSettings\":{\"dawn\":{\"up\":\"f2f2f2\",\"mid\":\"d1e8e2\",\"down\":\"efd2c2\"},\"noon\":{\"up\":\"80caff\",\"mid\":\"8ae8ff\",\"down\":\"f2f2f2\"},\"dusk\":{\"up\":\"5f6fa2\",\"mid\":\"e09fd5\",\"down\":\"ffdac1\"},\"night\":{\"up\":\"1b1b41\",\"mid\":\"1c1e3f\",\"down\":\"0b0e2f\"}},\"fogColorSettings\":{\"dawn\":{\"near\":\"1be5dd\",\"mid\":\"f9df9a\",\"far\":\"f9d8a7\"},\"noon\":{\"near\":\"ddd632\",\"mid\":\"ffffff\",\"far\":\"ffffff\"},\"dusk\":{\"near\":\"d98c32\",\"mid\":\"f9d8a7\",\"far\":\"f9d8a7\"},\"night\":{\"near\":\"0f8aff\",\"mid\":\"0a0c4f\",\"far\":\"000033\"}},\"miscProps\":{\"density\":{\"dawn\":{\"value\":0.0008},\"noon\":{\"value\":0.00044},\"dusk\":{\"value\":0.0009},\"night\":{\"value\":0.002}},\"lightIntensity\":{\"dawn\":{\"value\":0.9},\"noon\":{\"value\":1},\"dusk\":{\"value\":0.9},\"night\":{\"value\":0.6}}},\"skyProps\":{\"step1\":{\"value\":0.25},\"step2\":{\"value\":0.7},\"sharpness1\":{\"value\":0.4},\"sharpness2\":{\"value\":0.4}},\"terrainProps\":{\"grass\":{\"tip1\":\"52a752\",\"tip2\":\"285328\",\"base\":\"1b3f1b\",\"noiseScale\":2},\"terrain\":{\"grass\":\"1b3f1b\",\"beach\":\"d6a13c\",\"rock\":\"dddddd\"}},\"waterProps\":{\"colors\":{\"foam\":\"ffffff\",\"shallow\":\"71d1bf\",\"deep\":\"1cafc9\"},\"depthSoftness\":70,\"foamSpeed\":0.005,\"foamScale\":5,\"foamSoftness\":10,\"waveFreq\":30,\"waveAmp\":3.3,\"waveSpeed\":0.9}}"
+    },
+    "errors": []
+  },
+  "comparison": {
+    "signatureIdentical": true,
+    "orbitDifference": 9.992007221626409e-15,
+    "swimAnimationMatches": true,
+    "waterUIAndUniformMatch": true
+  }
+}

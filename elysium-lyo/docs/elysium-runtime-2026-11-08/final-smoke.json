@@ -1,0 +1,43 @@
+{
+  "errors": [],
+  "failed": [],
+  "state": {
+    "player": [
+      -500.92828286171647,
+      115.0393662915131,
+      158.89115485724645
+    ],
+    "camera": [
+      -592.2865612486258,
+      129.71708750336143,
+      118.47672638260616
+    ],
+    "settings": {
+      "graphicsQuality": 1,
+      "controls": 0,
+      "camera": {
+        "mode": 1,
+        "drag": 0.02,
+        "zoom": 0.5
+      }
+    },
+    "character": "",
+    "water": "c3",
+    "grass": "d3",
+    "objects": 210,
+    "uniforms": [
+      "textureWidth",
+      "textureHeight",
+      "fogRadius",
+      "waterColorShallowUniform",
+      "waterColorDeepUniform",
+      "depthSoftness",
+      "foamSpeed",
+      "foamScale",
+      "foamSoftness",
+      "waveFreq",
+      "waveAmp",
+      "waveSpeed"
+    ]
+  }
+}

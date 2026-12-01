@@ -1,0 +1,12 @@
+{
+  "nodeTests": {
+    "passed": 14,
+    "active": 11,
+    "archive": 3
+  },
+  "browserProductionPassed": 10,
+  "distOriginalAssetsVerified": 58,
+  "distBridgeHashVerified": true,
+  "distNewGarmentsPresent": true,
+  "build": "passed"
+}

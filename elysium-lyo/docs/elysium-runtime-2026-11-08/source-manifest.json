@@ -1,0 +1,382 @@
+{
+  "reference": "elysium-thebenezer-com-2026-11-07T14-57-34-548Z",
+  "origin": "https://elysium.thebenezer.com",
+  "runtime": {
+    "98872f2c.fbx": {
+      "bytes": 266304,
+      "sha256": "98872f2c9b0a8e6a98fe99e88b4125a05ec1e8493422b1b841b3bfe4a31f3b25"
+    },
+    "4dd659ec.svg": {
+      "bytes": 102244,
+      "sha256": "4dd659eca8d0048046a214a3271b90ecaff898cf95618098fd32e427d50a968f"
+    },
+    "c4769f7d.wav": {
+      "bytes": 59618,
+      "sha256": "c4769f7d21dab45f6e69a01ff0fe1443f1a1aec5536b0b742f7466eeff6edcee"
+    },
+    "ea6d94de.svg": {
+      "bytes": 1993,
+      "sha256": "ea6d94de964e81e2fdeb2f20785a2297a2df83408d4fbf50dc80650ee6b6db26"
+    },
+    "1da7b314.svg": {
+      "bytes": 486,
+      "sha256": "1da7b31445c8a1ebc7c7f987aa3f2021722f272827dd8428a635e356e6b9e3fa"
+    },
+    "d9577cb0.webp": {
+      "bytes": 32342,
+      "sha256": "d9577cb03965f3077efa6a8be674f946bd71029cc70770720e11a81b35e54da7"
+    },
+    "b82b7a2a.svg": {
+      "bytes": 527,
+      "sha256": "b82b7a2af1a4d8baef1d2eaf4b77774173172b30ef3c27a20dab3b7914c05d1b"
+    },
+    "5a747328.fbx": {
+      "bytes": 442576,
+      "sha256": "5a747328efb1c977a4a82a0fa47f23ac36484b193041aa89111c1eb72ec6caf9"
+    },
+    "59e2d6e6.webp": {
+      "bytes": 33404,
+      "sha256": "59e2d6e6ba860e4beaaaffd734df0da8796313337fe19d3aebca46f0389a627b"
+    },
+    "d3f8da8f.png": {
+      "bytes": 4233,
+      "sha256": "d3f8da8f41124c3a226572e7e8203857c7876e6bd836d5ad6e96aa9c37f35a3e"
+    },
+    "2bfa3222.js": {
+      "bytes": 353692,
+      "sha256": "37a04bddd7770a9e1552c3200d573b8acb44e1d1e4a807163ef1b14f5e9ee4a7"
+    },
+    "c2f74240.wav": {
+      "bytes": 370058,
+      "sha256": "c2f742404446e61c3a1abb96b8186cdc59c48247da979d0e209ddc4ee1ea2d22"
+    },
+    "c72c7dbb.wav": {
+      "bytes": 180362,
+      "sha256": "c72c7dbbc2c3bf1af4c30016d42f168a163e326ddbfeea176ae4f272d1f960fd"
+    },
+    "d5fb59c8.svg": {
+      "bytes": 343,
+      "sha256": "d5fb59c8567484ffe81fb127ed04b3c3711971e61ec9a8ddbea5a68107551043"
+    },
+    "df62b9c2.svg": {
+      "bytes": 1040,
+      "sha256": "df62b9c293d677552bb70cb5cec42a51404f758d7d5f0a5b705f9e6494ef9d73"
+    },
+    "f16c797b.fbx": {
+      "bytes": 138464,
+      "sha256": "f16c797b24e36d089c63a0d45280c1a589274d2b7405ff7bf9275168e3f509ca"
+    },
+    "14a7dd56.svg": {
+      "bytes": 1400,
+      "sha256": "14a7dd563dab472d0b2b0ad9fa815ebe148fa12228f3122335d0b475e5443db8"
+    },
+    "e7134c72.svg": {
+      "bytes": 430,
+      "sha256": "e7134c727bd038856eff1088949a721bdbd3edfb6939329ebd48010cdb6f128f"
+    },
+    "c36cd82e.mp3": {
+      "bytes": 992152,
+      "sha256": "c36cd82e10e1111982bbc1e28929dbc4fe27fd8725424cf441622994458c3d4a"
+    },
+    "78ed6722.mp3": {
+      "bytes": 272844,
+      "sha256": "78ed67227a9471586d290c0085ba80054b3c343ddc45ab62fcd3b9e4e5b4d49f"
+    },
+    "d00d058f.fbx": {
+      "bytes": 141424,
+      "sha256": "d00d058f9c1e4692c251d300cc820fa1a871f809814788e288b5d0561e637fca"
+    },
+    "3966dbf6.fbx": {
+      "bytes": 156176,
+      "sha256": "3966dbf6fbe973d227d009965b2fa478c4f3ec01ef8ab3b1aa63c0fb16ecb010"
+    },
+    "27566f68.wav": {
+      "bytes": 67118,
+      "sha256": "27566f68e39dbdb6d34aeec27fb7d7dc20b556a00269ad06fe700ef38f8bb289"
+    },
+    "c59aa2ac.webp": {
+      "bytes": 34800,
+      "sha256": "c59aa2accbf55a39df98c40d37a0705c8446a140d71888a53cd77a5851f6b02f"
+    },
+    "e638fe28.glb": {
+      "bytes": 1911984,
+      "sha256": "e638fe284e1fe39bafc04fc699a5c72ffaa930fdf51153ffaaa96ead79d4b333"
+    },
+    "d1881af8.svg": {
+      "bytes": 434,
+      "sha256": "d1881af8b1a89911f72d393bf0183a32a0b6647c529838358db8cbb533db61be"
+    },
+    "5df1cef2.webp": {
+      "bytes": 53740,
+      "sha256": "5df1cef2f557601db6892dcfe99dbbb22103352e48a4a9cb3719c1cdd2cd99e2"
+    },
+    "8e2c3386.svg": {
+      "bytes": 327,
+      "sha256": "8e2c33863c24d02cda0141a7f6d3d060eef105f8d7913392950178f8369c65a0"
+    },
+    "118049b5.svg": {
+      "bytes": 94238,
+      "sha256": "118049b54594e4e46652f3f4e5516f63a9c6310e388586d7668ae4963c1330d7"
+    },
+    "699805ce.webp": {
+      "bytes": 26720,
+      "sha256": "699805ce58e4e175e0dad285700fcd350cdb6e21f0b82876b3aa3edd67c058ff"
+    },
+    "ad707182.svg": {
+      "bytes": 327,
+      "sha256": "ad707182d24a7027408f99617ff764efed9d598c5024cf7042f240494915d951"
+    },
+    "d2a2b130.wav": {
+      "bytes": 243954,
+      "sha256": "d2a2b130ef12d86611f312efb96760f21939a2ac504352d78f6ea6ed79e3666d"
+    },
+    "e6ae32cc.svg": {
+      "bytes": 660,
+      "sha256": "e6ae32cc8380c4c2e26c00efdb9f9e201fab83edaa23cd7b8caf8a9195818eed"
+    },
+    "bd975076.webp": {
+      "bytes": 58252,
+      "sha256": "bd975076ba35c693e0e53e755285389add11f3d3f8444fc39fc9fc1d00767641"
+    },
+    "2ee1a96a.webp": {
+      "bytes": 103638,
+      "sha256": "2ee1a96a995181c8d0ecad06c8d577a1b29bce579708757699da2499e8f11ca2"
+    },
+    "96ff10ae.mp3": {
+      "bytes": 62193,
+      "sha256": "96ff10ae95bb78d15625904ee5ad0edf049fa779650b7b3cd2607d9a71ca1283"
+    },
+    "518e7998.webp": {
+      "bytes": 9562,
+      "sha256": "518e7998a9349e4871e2e93572f293b2db1ad6531f5a2a0df65844beb9173a9b"
+    },
+    "dbdc14d7.fbx": {
+      "bytes": 1017036,
+      "sha256": "dbdc14d7ee3477198e8ebd479de46b1418288da16b05b2c545f074104a851a3d"
+    },
+    "fc9dda8f.wav": {
+      "bytes": 168286,
+      "sha256": "fc9dda8f42ceaba1d14a6f90782c1c2e0c1b9968b576071b9bc0980aecdcb338"
+    },
+    "169ac0a4.webp": {
+      "bytes": 17458,
+      "sha256": "169ac0a498b0726c3241145acc416d22fe73c0d513aeb9e204ba617dfecfdc9e"
+    },
+    "c1547572.js": {
+      "bytes": 952434,
+      "sha256": "be50e69e447562ca8317b0653b4fad3b811ee1e39796357e6892f5e4b0ab7079"
+    },
+    "89e5d0d7.svg": {
+      "bytes": 324,
+      "sha256": "89e5d0d75688360b72cb94203c408a02f4d5b0e9ac3b118cd86c4e380b3a9300"
+    },
+    "961914ab.webp": {
+      "bytes": 47882,
+      "sha256": "961914abc1adc71258178f2f1edfa2c30844033978232a216d6496c8e2356bc7"
+    },
+    "827d0f04.wav": {
+      "bytes": 592366,
+      "sha256": "827d0f0464915c994db23e427fbb075865fc154c12d78332d5fd0d06289c8691"
+    },
+    "8477920d.svg": {
+      "bytes": 973,
+      "sha256": "8477920da427e693195b76f0020865683bea1368eb553606a6fbfe03672f2111"
+    },
+    "d5b2e199.glb": {
+      "bytes": 13332,
+      "sha256": "d5b2e19931fc322d007aeff8cea103b3e87cd5e6a8483126054c78d00b60e7cc"
+    },
+    "60bf53c0.mp3": {
+      "bytes": 809295,
+      "sha256": "60bf53c04aed429b606ed04610081e7c4e7025bdb2b0999ddf391aefe9dbb911"
+    },
+    "6603d841.wav": {
+      "bytes": 323334,
+      "sha256": "6603d8411aaf4c23663d4bece04d82e756811b9b98e3c681ce95a2cc09e3feec"
+    },
+    "98b8dba1.svg": {
+      "bytes": 548,
+      "sha256": "98b8dba16111c7028cb032b1fe182088504c3bd71198295e089b0385de792a64"
+    },
+    "107f66b9.glb": {
+      "bytes": 1528204,
+      "sha256": "107f66b90caf67de936ad2e8bdab2b8e849b3c229bede74a1566ed5ca49bf1e1"
+    },
+    "56d70334.mp3": {
+      "bytes": 44012,
+      "sha256": "56d703348a13b342213b6fe747b408af3c05e8f4367730f835d1a15927afebbe"
+    },
+    "b504b2d1.webp": {
+      "bytes": 38116,
+      "sha256": "b504b2d13bd566f8b723eb17245278585786a48f39c255cf1a7fa2ccd1f31190"
+    },
+    "2a355d41.fbx": {
+      "bytes": 159136,
+      "sha256": "2a355d41a2ad40fbf999788f303aa956c015c4e6a50b4e4a72c6a10acdfa56e4"
+    },
+    "0e6cf984.png": {
+      "bytes": 69628,
+      "sha256": "0e6cf9841689b4bc4c03333a8d16326f7fcb8d651629acd1d8b5b755b40fb476"
+    },
+    "471d4f76.css": {
+      "bytes": 18980,
+      "sha256": "b0d10f60e6875b4fc360b422f9deccccffec767f50b2378f7e5f82b58ff3f1c5"
+    },
+    "f40ad2e3.webp": {
+      "bytes": 28640,
+      "sha256": "f40ad2e3283b487b693c87aa1e15c06aa0e693f2e4bf19744d28b11576f76e8d"
+    },
+    "c6461518.glb": {
+      "bytes": 59552,
+      "sha256": "c646151848b6d9eeef36d426ef4d1b53353a3718f920dc700e537a83bd6d2106"
+    },
+    "8c5050d8.svg": {
+      "bytes": 268,
+      "sha256": "8c5050d891705dc9ceb912645768da32ea80b2315246ad6a6e52773c3eac6038"
+    }
+  },
+  "recovered": {
+    "c3e8a96a.mp3": {
+      "source": "https://elysium.thebenezer.com/assets/c3e8a96a.mp3",
+      "sha256": "c3e8a96a73a0297d16a6af193e1f43e1d93b107ea50000aedee7192815dd13c9"
+    },
+    "22dbaf05.mp3": {
+      "source": "https://elysium.thebenezer.com/assets/22dbaf05.mp3",
+      "sha256": "22dbaf0580ea441ec71db4908fe83cb1e69a2126d0545475ee4704f12f4dc408"
+    },
+    "e0c79c9c.mp3": {
+      "source": "https://elysium.thebenezer.com/assets/e0c79c9c.mp3",
+      "sha256": "e0c79c9c3a1dc5b5150a1ee835436d94446f088909b14012bab9b5f447207003"
+    },
+    "c431e940.glb": {
+      "source": "https://elysium.thebenezer.com/assets/c431e940.glb",
+      "sha256": "c431e940e4c656d7e7274ec82813c8b14173016024dec540e3a247a8bce4fa2f"
+    },
+    "3bd84bad.mp3": {
+      "source": "https://elysium.thebenezer.com/assets/3bd84bad.mp3",
+      "sha256": "3bd84bad8ba627c27b3bb0aa70c3beaec05e41d5f989f66180e7548f2b288fa7"
+    },
+    "c5baea1a.mp3": {
+      "source": "https://elysium.thebenezer.com/assets/c5baea1a.mp3",
+      "sha256": "c5baea1ad2c82ca75e85b920fa4148cfb95c80fd0522f5d3b24e35fd1496edfc"
+    },
+    "80c99f1b.svg": {
+      "source": "https://elysium.thebenezer.com/assets/80c99f1b.svg",
+      "sha256": "80c99f1b588292db14713cf872430af5f75d0b9288281c03ec25bf60f01c7f33"
+    },
+    "599a3742.mp3": {
+      "source": "https://elysium.thebenezer.com/assets/599a3742.mp3",
+      "sha256": "599a3742bd7ea1795f06bc7d3bd62f6f79a9d2b762e2c7f4d0f7a68dcdee564c"
+    },
+    "9aef11b1.mp3": {
+      "source": "https://elysium.thebenezer.com/assets/9aef11b1.mp3",
+      "sha256": "9aef11b1b5d6aebada50e736b8a4bd3b86b498d0485bfc1e91be9fd25f706920"
+    },
+    "lut/png/strong-amber.png": {
+      "file": "public/lut/png/strong-amber.png",
+      "source": "https://elysium.thebenezer.com/lut/png/strong-amber.png",
+      "sha256": "5e49476c46159948b77655ee6cea7ddb6e654cdc7e93c3d21fa83eab370314a4"
+    }
+  },
+  "presentationChanges": [
+    "471d4f76.css: remove remote Google Fonts import; local fonts provided by skin",
+    "2bfa3222.js: append read-only export only; original bytes preserved as prefix"
+  ],
+  "requiredIds": [
+    "halloweenMode",
+    "normalMode",
+    "move-instr",
+    "sprint-instr",
+    "jump-instr",
+    "logo",
+    "chroma-tooltip",
+    "chrono-mastery",
+    "aqua-tooltip",
+    "aquatic-alchemy",
+    "terra-tooltip",
+    "terra-chroma",
+    "mist-tooltip",
+    "mistweavers-touch",
+    "aurora-tooltip",
+    "aurora-artistry",
+    "toggleSound",
+    "sound-icon",
+    "settingsButton",
+    "cameraModeTxt",
+    "camera-mode",
+    "camera-drag-slider",
+    "canvas",
+    "natureManagerUI",
+    "timeManagerUI",
+    "timeSlider",
+    "timeSpeedSlider",
+    "dynamicDayButton",
+    "fogManagerUI",
+    "dawnFogColors",
+    "near",
+    "mid",
+    "far",
+    "noonFogColors",
+    "near",
+    "mid",
+    "far",
+    "duskFogColors",
+    "near",
+    "mid",
+    "far",
+    "nightFogColors",
+    "near",
+    "mid",
+    "far",
+    "fogDensitySlider",
+    "fogHeightSlider",
+    "skyManagerUI",
+    "dawnSkyColors",
+    "down",
+    "mid",
+    "up",
+    "noonSkyColors",
+    "down",
+    "mid",
+    "up",
+    "duskSkyColors",
+    "down",
+    "mid",
+    "up",
+    "nightSkyColors",
+    "down",
+    "mid",
+    "up",
+    "skyStep1",
+    "skyStep2",
+    "skySharp1",
+    "skySharp2",
+    "terrainManagerUI",
+    "grassColors",
+    "base",
+    "tip1",
+    "tip2",
+    "terrainColors",
+    "grass",
+    "beach",
+    "rock",
+    "grassNoiseScale",
+    "waterManagerUI",
+    "waterColors",
+    "foam",
+    "shallow",
+    "deep",
+    "depthSoftnessInp",
+    "foamSoftnessInp",
+    "foamScaleInp",
+    "foamSpeedInp",
+    "waveFreqInp",
+    "waveAmpInp",
+    "waveSpeedInp",
+    "saveButton",
+    "resetButton",
+    "awwwards"
+  ],
+  "bridgeSha256": "a2a0129ba0d5d518a32baa39d6f66278338b5cb92e96c8fd7640f7fdf3e33e69",
+  "originalFontImport": "@import\"/__external/fonts.googleapis.com/css2?family=Ysabeau+Office:ital,wght@0,300;1,500&display=swap\";"
+}

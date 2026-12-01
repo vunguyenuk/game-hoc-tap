@@ -1,0 +1,130 @@
+/* Chỉ trình bày. Không thay trạng thái/transform của inputDom, orbitDom hoặc canvas. */
+:root {
+  --lyo-ink: #151720;
+  --lyo-paper: #fffefa;
+  --lyo-lime: #c7ff72;
+  --lyo-yellow: #fec83e;
+  --lyo-red: #f42f4c;
+  --lyo-muted: #424635;
+  --lyo-display: 'Paytone One', sans-serif;
+  --lyo-body: 'Barlow', sans-serif;
+  --lyo-hex: polygon(25% 1%, 75% 0, 100% 50%, 75% 100%, 25% 99%, 0 50%);
+}
+body { font-family: var(--lyo-body); font-weight: 500; color: var(--lyo-ink); }
+button, input { font-family: inherit; }
+button { color: var(--lyo-ink); }
+button:focus-visible, input:focus-visible { outline: 3px solid var(--lyo-ink); outline-offset: 4px; }
+.title, h2, h3, .tooltip h6, .exploreText, .NaButton, .choiceButton {
+  font-family: var(--lyo-display); font-weight: 400; font-style: normal; text-transform: uppercase;
+}
+.title { font-size: 21px; line-height: 1.2; }
+.popup, .halloweenPopup, .settings-panel, .natureManager {
+  background: var(--lyo-paper);
+  border: 3px solid var(--lyo-ink);
+  border-radius: 2px 8px 3px 5px;
+  box-shadow: 7px 9px 0 var(--lyo-ink);
+}
+.popup { width: 440px; padding: 20px 28px; }
+.popup .title { display: inline-block; color: var(--lyo-lime); background: var(--lyo-ink); padding: 3px 10px 6px; }
+.caption { font-size: 16px; line-height: 1.4; }
+.key {
+  font-family: var(--lyo-display); background: var(--lyo-paper);
+  border: 2px solid var(--lyo-ink); border-radius: 1px;
+  box-shadow: 3px 4px 0 var(--lyo-ink); font-size: 18px;
+}
+.key:nth-child(2n) { rotate: 2deg; }
+.halloweenPopup { width: min(550px, calc(100vw - 40px)); padding: 24px 32px 60px; }
+.halloweenPopup .title { font-size: 25px; line-height: 1.2; }
+.choice-buttons { flex-wrap: wrap; gap: 14px; }
+.choice-buttons .choiceButton {
+  border: 2px solid var(--lyo-ink); border-radius: 0;
+  box-shadow: 4px 5px 0 var(--lyo-ink); min-height: 44px; padding: 8px 12px;
+  background: var(--lyo-paper); font-size: 14px; margin: 0;
+}
+.choice-buttons #halloweenMode { background: var(--lyo-yellow); }
+.choice-buttons .choiceButton:hover { background: var(--lyo-lime); color: var(--lyo-ink); }
+.credits { font-size: 12px; bottom: 18px; }
+.loadingScreen { background-color: #e9e4da; }
+.loadingContainer { border: 3px solid var(--lyo-ink); box-shadow: 8px 10px 0 var(--lyo-ink); border-radius: 6px !important; }
+.loadingBar { stroke: var(--lyo-lime); }
+.exploreText { font-size: 26px; color: var(--lyo-ink); padding: 10px; }
+.exploreNoAudio {
+  font-size: 16px; font-weight: 700; color: var(--lyo-ink); background: var(--lyo-paper);
+  border: 2px solid var(--lyo-ink); padding: 8px 16px; box-shadow: 4px 5px 0 var(--lyo-ink);
+  white-space: nowrap;
+}
+.loadingTextItem { color: var(--lyo-ink); font-weight: 700; font-size: 17px; text-shadow: 0 1px 2px var(--lyo-paper); }
+.loadingTextContainer { pointer-events: none; }
+.lyo-logo { position: fixed; left: 65px; top: 35px; z-index: 5; padding: 7px 12px 9px; background: var(--lyo-paper); border: 2px solid var(--lyo-ink); box-shadow: 4px 5px 0 var(--lyo-ink); rotate: -2deg; }
+.lyo-logo strong { display: block; font-family: var(--lyo-display); font-weight: 400; font-size: 22px; line-height: 1.1; }
+.lyo-logo span { display: block; margin-top: 3px; font-size: 10px; font-weight: 700; letter-spacing: .04em; background: var(--lyo-lime); padding: 1px 4px; text-align: center; }
+.lyo-logo .logo-top { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0 !important; cursor: pointer; }
+#awwwards { display: none; }
+.nav-button { background: var(--lyo-paper); border: 2px solid var(--lyo-ink); border-radius: 1px; box-shadow: 4px 5px 0 var(--lyo-ink); }
+.nav-button:hover { background: var(--lyo-lime); }
+.nav-button:hover .nav-icon { filter: none; }
+.nav-button .nav-icon { padding: 10px; }
+.settings-panel, .natureManager { scrollbar-width: thin; scrollbar-color: var(--lyo-ink) transparent; }
+/* Bảng gốc đóng bằng max-height: 0; viền/bóng của skin không được lộ thành hai vạch. */
+.natureManager:not([style*="max-height: 640px"]) { visibility: hidden; border-color: transparent; box-shadow: none; }
+.settings-panel h2, .natureManager h2 { color: var(--lyo-paper); -webkit-text-stroke: 4px var(--lyo-ink); paint-order: stroke fill; text-shadow: 2px 3px 0 var(--lyo-ink); font-size: 28px; letter-spacing: .02em; }
+.settings-panel h3 { font-size: 16px; padding: 4px 10px 6px; display: inline-block; background: var(--lyo-ink); color: var(--lyo-lime); }
+.settings-panel .subdivision .option { padding: 8px 0; gap: 12px; }
+.settings-panel .subdivision .option h6 { font-size: 17px; font-weight: 700; }
+.settings-panel .subdivision .option p, .settings-panel .description { color: var(--lyo-muted); line-height: 1.35; }
+.settings-panel .subdivision .circular-button,
+.natureManager .section .section-content .colorRow div .circular-button {
+  background: var(--lyo-ink); border: 0; width: 28px; height: 28px;
+  min-width: 28px; clip-path: var(--lyo-hex); border-radius: 0;
+}
+.settings-panel .subdivision .circular-button::before,
+.natureManager .section .section-content .colorRow div .circular-button::before { width: 16px; height: 16px; border-radius: 0; clip-path: var(--lyo-hex); background: var(--lyo-paper); }
+.settings-panel .subdivision .circular-button.active,
+.natureManager .section .section-content .colorRow div .circular-button.active { background: var(--lyo-ink); }
+.settings-panel .subdivision .circular-button.active::before,
+.natureManager .section .section-content .colorRow div .circular-button.active::before { background: var(--lyo-lime); }
+.settings-panel .subdivision .option .camera-switch-button { border-color: var(--lyo-ink); border-radius: 0; background: var(--lyo-lime); width: 30px; height: 30px; }
+.settings-panel .subdivision .slider-input,
+.natureManager .section .section-content .sliderInput { background: var(--lyo-ink); border-radius: 0; height: 7px; }
+.settings-panel .subdivision .slider-input::-webkit-slider-thumb,
+.natureManager .section .section-content .sliderInput::-webkit-slider-thumb { width: 22px; height: 22px; background: var(--lyo-lime); border: 2px solid var(--lyo-ink); border-radius: 0; clip-path: var(--lyo-hex); }
+.natureManager .section { border-radius: 0; padding: 12px 26px; }
+.natureManager .section .section-header { background: var(--lyo-ink); color: var(--lyo-paper); padding: 7px 10px; }
+.natureManager .section-header h4 { font-family: var(--lyo-display); font-size: 14px; font-weight: 400; }
+.natureManager .section-toggle { filter: invert(1); }
+.natureManager .section .section-content .colorRow p,
+.natureManager .section .section-content label { color: var(--lyo-muted); font-weight: 600; }
+.natureManager .section .section-content .colorPicker { width: 28px; height: 28px; }
+.natureManager .section .section-content .colorPicker::-webkit-color-swatch { border: 2px solid var(--lyo-ink); border-radius: 0; }
+.natureManager .NA-buttons { gap: 18px; }
+.natureManager .NA-buttons .NaButton { min-height: 42px; width: auto; min-width: 90px; margin: 0; color: var(--lyo-ink); border: 2px solid var(--lyo-ink); border-radius: 0; background: var(--lyo-paper); box-shadow: 4px 5px 0 var(--lyo-ink); }
+.natureManager .NA-buttons #saveButton { background: var(--lyo-lime); }
+.natureManager .NA-buttons .NaButton:hover { color: var(--lyo-ink); background: var(--lyo-yellow); }
+.natureManager .closeNM { background: var(--lyo-paper); padding: 3px; border: 2px solid var(--lyo-ink); }
+.powerUps-container .powerUp-button { background: var(--lyo-lime); border-radius: 0; clip-path: var(--lyo-hex); }
+.powerUps-container .powerUps { background: var(--lyo-ink); border-radius: 2px; padding: 3px; box-shadow: 4px 5px 0 var(--lyo-paper); }
+.powerUps-container .powerUps .powerUp-icon .powerImage { background: var(--lyo-paper); border-radius: 0; clip-path: var(--lyo-hex); }
+.powerUps-container .powerUps .powerUp-icon .tooltip { background: var(--lyo-paper); border: 2px solid var(--lyo-ink); border-radius: 0; box-shadow: 5px 6px 0 var(--lyo-ink); padding: 12px; }
+.powerUps-container .powerUps .powerUp-icon .tooltip h6 { font-size: 15px; font-style: normal; }
+.powerUps-container .powerUps .powerUp-icon .tooltip p { color: var(--lyo-muted); font-size: 14px; line-height: 1.3; }
+.joystick { border: 2px solid var(--lyo-ink); background: #fffefa55; box-shadow: none; }
+.button-style { background: var(--lyo-lime); border-radius: 0; clip-path: var(--lyo-hex); }
+.button-style::after { background: transparent; border: 2px solid var(--lyo-ink); box-shadow: none; border-radius: 0; clip-path: var(--lyo-hex); }
+.jump-button { background: var(--lyo-yellow); }
+@media (max-width: 768px) {
+  .lyo-logo { top: 16px; left: 16px; padding: 6px 9px; }
+  .lyo-logo strong { font-size: 18px; }
+  .nav-button { top: 20px; right: 18px; }
+  .sound-button { right: 76px; }
+  .settings-panel { right: 18px; width: min(360px, calc(100vw - 36px)); padding: 22px; }
+  .halloweenPopup { padding: 22px 20px 60px; }
+  .halloweenPopup .title { font-size: 22px; }
+  .popup { width: calc(100vw - 40px); max-width: 440px; padding: 16px; }
+  .popup .title { font-size: 17px; }
+  .popup .instruction { width: auto; flex: 1; margin-right: 8px; }
+  .popup .keyboard { width: 120px; }
+  .caption { font-size: 14px; }
+  .loadingTextContainer { bottom: 92px; height: 86px; padding: 8px 16px; }
+  .loadingTextItem { font-size: 14px; }
+  .exploreNoAudio { font-size: 14px; }
+}

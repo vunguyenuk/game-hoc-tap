@@ -1,0 +1,258 @@
+[
+  {
+    "test": "separate-garments-original-skeleton-valid-interpolated-weights",
+    "pass": true,
+    "animation": "idle",
+    "action": 0,
+    "bodyBones": 25,
+    "bodyShadow": [
+      true,
+      true
+    ],
+    "shells": [
+      {
+        "name": "lyo-shirt",
+        "vertices": 7269,
+        "sameSkeleton": true,
+        "bindMatrixMatches": true,
+        "finite": true,
+        "validBones": true,
+        "maxWeightError": 4.470348358154297e-8,
+        "visible": true,
+        "shadow": [
+          true,
+          true
+        ],
+        "motion": 0,
+        "time": 10.830899999976157
+      },
+      {
+        "name": "lyo-shorts",
+        "vertices": 9762,
+        "sameSkeleton": true,
+        "bindMatrixMatches": true,
+        "finite": true,
+        "validBones": true,
+        "maxWeightError": 4.470348358154297e-8,
+        "visible": true,
+        "shadow": [
+          true,
+          true
+        ],
+        "motion": 0,
+        "time": 10.830899999976157
+      }
+    ]
+  },
+  {
+    "test": "no-duplicate-garments-after-presentation-ticks",
+    "pass": true
+  },
+  {
+    "test": "native-physics-water-shader-animation-durations-preserved",
+    "pass": true
+  },
+  {
+    "test": "09-run-front",
+    "pass": true,
+    "state": {
+      "animation": "run",
+      "action": 2,
+      "bodyBones": 25,
+      "bodyShadow": [
+        true,
+        true
+      ],
+      "shells": [
+        {
+          "name": "lyo-shirt",
+          "vertices": 7269,
+          "sameSkeleton": true,
+          "bindMatrixMatches": true,
+          "finite": true,
+          "validBones": true,
+          "maxWeightError": 4.470348358154297e-8,
+          "visible": true,
+          "shadow": [
+            true,
+            true
+          ],
+          "motion": 1,
+          "time": 13.764299999952337
+        },
+        {
+          "name": "lyo-shorts",
+          "vertices": 9762,
+          "sameSkeleton": true,
+          "bindMatrixMatches": true,
+          "finite": true,
+          "validBones": true,
+          "maxWeightError": 4.470348358154297e-8,
+          "visible": true,
+          "shadow": [
+            true,
+            true
+          ],
+          "motion": 1,
+          "time": 13.764299999952337
+        }
+      ]
+    }
+  },
+  {
+    "test": "10-run-side",
+    "pass": true,
+    "state": {
+      "animation": "run",
+      "action": 2,
+      "bodyBones": 25,
+      "bodyShadow": [
+        true,
+        true
+      ],
+      "shells": [
+        {
+          "name": "lyo-shirt",
+          "vertices": 7269,
+          "sameSkeleton": true,
+          "bindMatrixMatches": true,
+          "finite": true,
+          "validBones": true,
+          "maxWeightError": 4.470348358154297e-8,
+          "visible": true,
+          "shadow": [
+            true,
+            true
+          ],
+          "motion": 1,
+          "time": 14.997699999928496
+        },
+        {
+          "name": "lyo-shorts",
+          "vertices": 9762,
+          "sameSkeleton": true,
+          "bindMatrixMatches": true,
+          "finite": true,
+          "validBones": true,
+          "maxWeightError": 4.470348358154297e-8,
+          "visible": true,
+          "shadow": [
+            true,
+            true
+          ],
+          "motion": 1,
+          "time": 14.997699999928496
+        }
+      ]
+    }
+  },
+  {
+    "test": "jump-native-animation-with-garments",
+    "pass": true,
+    "state": {
+      "animation": "jump",
+      "action": 0,
+      "bodyBones": 25,
+      "bodyShadow": [
+        true,
+        true
+      ],
+      "shells": [
+        {
+          "name": "lyo-shirt",
+          "vertices": 7269,
+          "sameSkeleton": true,
+          "bindMatrixMatches": true,
+          "finite": true,
+          "validBones": true,
+          "maxWeightError": 4.470348358154297e-8,
+          "visible": true,
+          "shadow": [
+            true,
+            true
+          ],
+          "motion": 0,
+          "time": 15.931100000023868
+        },
+        {
+          "name": "lyo-shorts",
+          "vertices": 9762,
+          "sameSkeleton": true,
+          "bindMatrixMatches": true,
+          "finite": true,
+          "validBones": true,
+          "maxWeightError": 4.470348358154297e-8,
+          "visible": true,
+          "shadow": [
+            true,
+            true
+          ],
+          "motion": 0,
+          "time": 15.931100000023868
+        }
+      ]
+    }
+  },
+  {
+    "test": "first-person-hides-all-garments-third-person-restores",
+    "pass": true
+  },
+  {
+    "test": "native-swim-with-bound-garments",
+    "pass": true,
+    "state": {
+      "animation": "swim",
+      "action": 5,
+      "bodyBones": 25,
+      "bodyShadow": [
+        true,
+        true
+      ],
+      "shells": [
+        {
+          "name": "lyo-shirt",
+          "vertices": 7269,
+          "sameSkeleton": true,
+          "bindMatrixMatches": true,
+          "finite": true,
+          "validBones": true,
+          "maxWeightError": 4.470348358154297e-8,
+          "visible": true,
+          "shadow": [
+            true,
+            true
+          ],
+          "motion": 0,
+          "time": 20.381100000023874
+        },
+        {
+          "name": "lyo-shorts",
+          "vertices": 9762,
+          "sameSkeleton": true,
+          "bindMatrixMatches": true,
+          "finite": true,
+          "validBones": true,
+          "maxWeightError": 4.470348358154297e-8,
+          "visible": true,
+          "shadow": [
+            true,
+            true
+          ],
+          "motion": 0,
+          "time": 20.381100000023874
+        }
+      ]
+    }
+  },
+  {
+    "test": "desktop-console-network",
+    "pass": true,
+    "errors": [],
+    "failed": []
+  },
+  {
+    "test": "mobile390-two-garments-render",
+    "pass": true,
+    "errors": []
+  }
+]
